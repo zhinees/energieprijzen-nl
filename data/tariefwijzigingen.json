@@ -118,5 +118,13 @@
     "vanInclBtw": -0.01361,
     "naarInclBtw": -0.02133,
     "bron": "rekentool"
+  },
+  {
+    "datum": "2026-11-30",
+    "leverancier": "frank",
+    "veld": "gasInkoopopslag",
+    "vanInclBtw": 0.07986,
+    "naarInclBtw": 0.09801,
+    "bron": "rekentool"
   }
 ]

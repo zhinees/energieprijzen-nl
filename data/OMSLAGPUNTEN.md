@@ -107,7 +107,6 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 
 | Lagere vaste kosten | Lagere opslag | Omslagpunt (m³/jaar) |
 | --- | --- | --- |
-| Vandebron | Frank Energie | 5 |
 | easyEnergy | EnergyZero | 109 |
 | easyEnergy | Greenchoice | 109 |
 | easyEnergy | Zonopnaam Energie | 120 |
@@ -117,6 +116,9 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Eneco | EnergyZero | 202 |
 | Eneco | Greenchoice | 202 |
 | Eneco | Zonopnaam Energie | 242 |
+| Frank Energie | EnergyZero | 260 |
+| Frank Energie | Greenchoice | 260 |
+| Frank Energie | Zonopnaam Energie | 331 |
 | Vandebron | EnergyZero | 354 |
 | Vandebron | Greenchoice | 354 |
 | Tibber | Zonneplan | 374 |
@@ -126,19 +128,17 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Tibber | Powerpeers | 499 |
 | Live Energy | Zonneplan | 511 |
 | Energiedirect | Budget Thuis (Budget Energie) | 552 |
-| Pure Energie | Frank Energie | 596 |
 | easyEnergy | ANWB Energie | 623 |
 | Pure Energie | EnergyZero | 723 |
 | Pure Energie | Greenchoice | 723 |
 | Eneco | OM | nieuwe energie | 763 |
 | Pure Energie | Zonopnaam Energie | 910 |
 | Live Energy | Powerpeers | 923 |
+| Frank Energie | OM | nieuwe energie | 1.047 |
 | Eneco | ANWB Energie | 1.182 |
-| Frank Energie | EnergyZero | 1.222 |
-| Frank Energie | Greenchoice | 1.222 |
 | Tibber | EnergyZero | 1.352 |
 | Tibber | Greenchoice | 1.352 |
-| Tibber | Frank Energie | 1.428 |
+| Frank Energie | ANWB Energie | 1.556 |
 | Vandebron | OM | nieuwe energie | 1.568 |
 | Pure Energie | OM | nieuwe energie | 1.592 |
 | Pure Energie | Vandebron | 1.634 |
@@ -149,13 +149,11 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Powerpeers | Greenchoice | 2.098 |
 | Tibber | Zonopnaam Energie | 2.135 |
 | Vandebron | ANWB Energie | 2.166 |
-| Live Energy | Frank Energie | 2.355 |
 | Zonneplan | EnergyZero | 2.970 |
 | Zonneplan | Greenchoice | 2.970 |
 | Live Energy | Zonopnaam Energie | 3.597 |
 | Tibber | OM | nieuwe energie | 3.709 |
 | Tibber | ANWB Energie | 3.906 |
-| Powerpeers | Frank Energie | 4.018 |
 | OM | nieuwe energie | ANWB Energie | 4.422 |
 | NextEnergy | EnergyZero | 4.474 |
 | NextEnergy | Greenchoice | 4.474 |
@@ -166,12 +164,11 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Powerpeers | Zonopnaam Energie | 6.701 |
 | Powerpeers | ANWB Energie | 7.925 |
 | Zonopnaam Energie | ANWB Energie | 8.820 |
-| Frank Energie | ANWB Energie | 10.784 |
+| Pure Energie | Frank Energie | 11.515 |
 | Zonneplan | ANWB Energie | 13.125 |
 | Powerpeers | OM | nieuwe energie | 13.262 |
 | NextEnergy | ANWB Energie | 20.509 |
 | Essent | ANWB Energie | 23.500 |
-| Zonneplan | Frank Energie | 64.286 |
 | Zonneplan | Zonopnaam Energie | 107.214 |
 | Vattenfall (FlexPrijs) | EnergyZero | 393.913 |
 | Vattenfall (FlexPrijs) | Greenchoice | 393.913 |
