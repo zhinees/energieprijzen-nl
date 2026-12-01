@@ -126,5 +126,45 @@
     "vanInclBtw": 0.07986,
     "naarInclBtw": 0.09801,
     "bron": "rekentool"
+  },
+  {
+    "datum": "2026-12-01",
+    "leverancier": "anwb",
+    "veld": "stroomVastPerMaand",
+    "vanInclBtw": 8.52,
+    "naarInclBtw": 8.5,
+    "bron": "rekentool"
+  },
+  {
+    "datum": "2026-12-01",
+    "leverancier": "budget",
+    "veld": "stroomVastPerMaand",
+    "vanInclBtw": 5.99,
+    "naarInclBtw": 6.99,
+    "bron": "rekentool"
+  },
+  {
+    "datum": "2026-12-01",
+    "leverancier": "budget",
+    "veld": "stroomInkoopopslag",
+    "vanInclBtw": 0.01682,
+    "naarInclBtw": 0.0179,
+    "bron": "rekentool"
+  },
+  {
+    "datum": "2026-12-01",
+    "leverancier": "budget",
+    "veld": "gasVastPerMaand",
+    "vanInclBtw": 5.99,
+    "naarInclBtw": 6.99,
+    "bron": "rekentool"
+  },
+  {
+    "datum": "2026-12-01",
+    "leverancier": "budget",
+    "veld": "gasInkoopopslag",
+    "vanInclBtw": 0.06413,
+    "naarInclBtw": 0.074,
+    "bron": "rekentool"
   }
 ]
