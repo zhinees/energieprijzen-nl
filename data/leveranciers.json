@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/leveranciers.schema.json",
   "versie": 1,
-  "gegenereerdOp": "2026-12-01T22:35:29.090Z",
+  "gegenereerdOp": "2026-12-03T03:46:29.709Z",
   "valuta": "EUR",
   "leveranciers": [
     {
@@ -24,7 +24,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-12-01T22:35:29.090Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.anwb.nl/energie/actuele-tarieven"
         },
         "stroomInkoopopslag": {
@@ -45,7 +45,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.anwb.nl/energie/actuele-tarieven"
         },
         "gasInkoopopslag": {
@@ -69,7 +69,7 @@
           "bronUrl": "https://www.anwb.nl/energie/actuele-tarieven"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z",
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z",
       "eerder": {
         "stroomVastPerMaand": [
           {
@@ -123,7 +123,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-12-01T22:35:29.090Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.budgetthuis.nl/energie/dynamisch-energiecontract"
         },
         "stroomInkoopopslag": {
@@ -133,7 +133,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-12-01T22:35:29.090Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.budgetthuis.nl/energie/dynamisch-energiecontract"
         },
         "gasVastPerMaand": {
@@ -143,7 +143,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-12-01T22:35:29.090Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.budgetthuis.nl/energie/dynamisch-energiecontract"
         },
         "gasInkoopopslag": {
@@ -153,7 +153,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-12-01T22:35:29.090Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.budgetthuis.nl/energie/dynamisch-energiecontract"
         },
         "terugleverCorrectie": {
@@ -163,11 +163,11 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.budgetthuis.nl/energie/dynamisch-energiecontract"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z",
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z",
       "eerder": {
         "stroomVastPerMaand": [
           {
@@ -280,7 +280,7 @@
           "bronUrl": "https://klantworden.easyenergy.com/api/v1/fetch-products"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "eneco",
@@ -341,7 +341,7 @@
           "bronUrl": "https://www.eneco.nl/duurzame-energie/dynamisch-energiecontract/"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "energiedirect",
@@ -402,7 +402,7 @@
           "bronUrl": "https://www.energiedirect.nl/api/public/dynamicpricing/dynamic-prices/v1"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "energiek",
@@ -463,7 +463,7 @@
           "bronUrl": "https://www.energiek.nl/energie/dynamisch"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "energyzero",
@@ -524,7 +524,7 @@
           "bronUrl": "https://aanbod.energyzero.nl/link/start"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "essent",
@@ -585,7 +585,7 @@
           "bronUrl": "https://www.essent.nl/api/public/dynamicpricing/dynamic-prices/v1"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "frank",
@@ -608,7 +608,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-28T10:58:09.697Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.frankenergie.nl/nl/dynamisch-energiecontract"
         },
         "stroomInkoopopslag": {
@@ -618,7 +618,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-28T10:58:09.697Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.frankenergie.nl/nl/dynamisch-energiecontract"
         },
         "gasVastPerMaand": {
@@ -628,7 +628,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.frankenergie.nl/nl/dynamisch-energiecontract"
         },
         "gasInkoopopslag": {
@@ -638,7 +638,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-11-30T15:33:56.658Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.frankenergie.nl/nl/dynamisch-energiecontract"
         },
         "terugleverCorrectie": {
@@ -648,11 +648,11 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-28T10:58:09.697Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.frankenergie.nl/nl/dynamisch-energiecontract"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z",
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z",
       "eerder": {
         "gasInkoopopslag": [
           {
@@ -725,7 +725,7 @@
           "bronUrl": "https://onboarding.api.energyzero.nl/v1/offers"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "liveenergy",
@@ -786,7 +786,7 @@
           "bronUrl": "https://aanmelden.liveenergy.nl"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "mega",
@@ -829,7 +829,7 @@
           "bronUrl": "https://onboarding.mega.nl/campagne/nBUGfwmTF0YICqU7"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "nextenergy",
@@ -851,7 +851,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.nextenergy.nl/dynamische-energie"
         },
         "stroomInkoopopslag": {
@@ -861,7 +861,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.nextenergy.nl/dynamische-energie"
         },
         "gasVastPerMaand": {
@@ -871,7 +871,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.nextenergy.nl/dynamische-energie"
         },
         "gasInkoopopslag": {
@@ -881,7 +881,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.nextenergy.nl/dynamische-energie"
         },
         "terugleverCorrectie": {
@@ -894,7 +894,7 @@
           "bronUrl": "https://www.nextenergy.nl/dynamische-energie"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "om",
@@ -955,7 +955,7 @@
           "bronUrl": "https://www.samenom.nl/tarieven/"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "powerpeers",
@@ -1016,7 +1016,7 @@
           "bronUrl": "https://powerpeers.codecast.nl/services/public/newcustomer/calculate"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "pure",
@@ -1077,7 +1077,7 @@
           "bronUrl": "https://pure-energie.nl/energiecontract/dynamisch-energiecontract/"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "tibber",
@@ -1099,7 +1099,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://tibber.com/nl/energiecontract"
         },
         "stroomInkoopopslag": {
@@ -1109,7 +1109,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://tibber.com/nl/energiecontract"
         },
         "gasVastPerMaand": {
@@ -1119,7 +1119,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://tibber.com/nl/energiecontract"
         },
         "gasInkoopopslag": {
@@ -1129,7 +1129,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://tibber.com/nl/energiecontract"
         },
         "terugleverCorrectie": {
@@ -1139,7 +1139,7 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://tibber.com/nl/energiecontract"
         }
       },
@@ -1179,7 +1179,7 @@
           }
         ]
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "vandebron",
@@ -1202,7 +1202,8 @@
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
           "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
-          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch"
+          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch",
+          "laatsteFout": "rekentool gaf geen waarde"
         },
         "stroomInkoopopslag": {
           "bedragInclBtw": 0.015,
@@ -1212,7 +1213,8 @@
           "geverifieerd": true,
           "sinds": "2026-11-23T14:44:36.480Z",
           "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
-          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch"
+          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch",
+          "laatsteFout": "rekentool gaf geen waarde"
         },
         "gasVastPerMaand": {
           "bedragInclBtw": 6.995225,
@@ -1222,7 +1224,8 @@
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
           "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
-          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch"
+          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch",
+          "laatsteFout": "rekentool gaf geen waarde"
         },
         "gasInkoopopslag": {
           "bedragInclBtw": 0.09206,
@@ -1232,7 +1235,8 @@
           "geverifieerd": true,
           "sinds": "2026-11-23T14:44:36.480Z",
           "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
-          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch"
+          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch",
+          "laatsteFout": "rekentool gaf geen waarde"
         },
         "terugleverCorrectie": {
           "bedragInclBtw": -0.02133,
@@ -1242,10 +1246,12 @@
           "geverifieerd": true,
           "sinds": "2026-11-23T14:44:36.480Z",
           "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
-          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch"
+          "bronUrl": "https://vandebron.nl/energie/energiecontract/dynamisch",
+          "laatsteFout": "rekentool gaf geen waarde"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z",
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z",
+      "ophaalfout": "rekentool: geen netbeheerder gevonden voor het testadres",
       "eerder": {
         "stroomInkoopopslag": [
           {
@@ -1296,7 +1302,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.vattenfall.nl/energie/dynamisch-energiecontract/"
         },
         "stroomInkoopopslag": {
@@ -1306,7 +1312,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.vattenfall.nl/energie/dynamisch-energiecontract/"
         },
         "gasVastPerMaand": {
@@ -1316,7 +1322,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.vattenfall.nl/energie/dynamisch-energiecontract/"
         },
         "gasInkoopopslag": {
@@ -1326,7 +1332,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.vattenfall.nl/energie/dynamisch-energiecontract/"
         },
         "terugleverCorrectie": {
@@ -1336,11 +1342,11 @@
           "bron": "website",
           "geverifieerd": true,
           "sinds": "2026-09-26T20:50:05.481Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.vattenfall.nl/energie/dynamisch-energiecontract/"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "zonneplan",
@@ -1401,7 +1407,7 @@
           "bronUrl": "https://start.zonneplan.nl/energie"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     },
     {
       "id": "zonopnaam",
@@ -1424,7 +1430,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-30T17:46:46.461Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.zonopnaam.nl/tarieven"
         },
         "stroomInkoopopslag": {
@@ -1434,7 +1440,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-30T17:46:46.461Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.zonopnaam.nl/tarieven"
         },
         "gasVastPerMaand": {
@@ -1444,7 +1450,7 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-30T17:46:46.461Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.zonopnaam.nl/tarieven"
         },
         "gasInkoopopslag": {
@@ -1454,11 +1460,11 @@
           "bron": "rekentool",
           "geverifieerd": true,
           "sinds": "2026-09-30T17:46:46.461Z",
-          "laatstGecontroleerd": "2026-12-01T22:35:29.090Z",
+          "laatstGecontroleerd": "2026-12-03T03:46:29.709Z",
           "bronUrl": "https://www.zonopnaam.nl/tarieven"
         }
       },
-      "laatstUitgevoerd": "2026-12-01T22:35:29.090Z"
+      "laatstUitgevoerd": "2026-12-03T03:46:29.709Z"
     }
   ]
 }
