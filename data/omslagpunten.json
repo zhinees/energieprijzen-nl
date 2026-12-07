@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/omslagpunten.schema.json",
   "versie": 1,
-  "gegenereerdOp": "2026-12-01T22:35:58.196Z",
+  "gegenereerdOp": "2026-12-07T15:30:22.777Z",
   "valuta": "EUR",
   "btw": "inclusief",
   "uitleg": "Alleen het deel dat per leverancier verschilt: vaste kosten x 12 + verbruik x inkoopopslag - teruglevering x terugleverCorrectie, incl. btw. Omslagpunten zijn in kWh (stroom, teruglevering) of m3 (gas) per jaar.",
@@ -411,6 +411,11 @@
     ],
     "paren": [
       {
+        "lageVasteKosten": "vandebron",
+        "lageOpslag": "frank",
+        "omslagpunt": 5
+      },
+      {
         "lageVasteKosten": "easyenergy",
         "lageOpslag": "energyzero",
         "omslagpunt": 109
@@ -454,21 +459,6 @@
         "lageVasteKosten": "eneco",
         "lageOpslag": "zonopnaam",
         "omslagpunt": 242
-      },
-      {
-        "lageVasteKosten": "frank",
-        "lageOpslag": "energyzero",
-        "omslagpunt": 260
-      },
-      {
-        "lageVasteKosten": "frank",
-        "lageOpslag": "greenchoice",
-        "omslagpunt": 260
-      },
-      {
-        "lageVasteKosten": "frank",
-        "lageOpslag": "zonopnaam",
-        "omslagpunt": 331
       },
       {
         "lageVasteKosten": "vandebron",
@@ -516,6 +506,11 @@
         "omslagpunt": 511
       },
       {
+        "lageVasteKosten": "pure",
+        "lageOpslag": "frank",
+        "omslagpunt": 596
+      },
+      {
         "lageVasteKosten": "easyenergy",
         "lageOpslag": "anwb",
         "omslagpunt": 623
@@ -551,11 +546,6 @@
         "omslagpunt": 923
       },
       {
-        "lageVasteKosten": "frank",
-        "lageOpslag": "om",
-        "omslagpunt": 1047
-      },
-      {
         "lageVasteKosten": "liveenergy",
         "lageOpslag": "budget",
         "omslagpunt": 1054
@@ -571,6 +561,16 @@
         "omslagpunt": 1182
       },
       {
+        "lageVasteKosten": "frank",
+        "lageOpslag": "energyzero",
+        "omslagpunt": 1222
+      },
+      {
+        "lageVasteKosten": "frank",
+        "lageOpslag": "greenchoice",
+        "omslagpunt": 1222
+      },
+      {
         "lageVasteKosten": "tibber",
         "lageOpslag": "energyzero",
         "omslagpunt": 1352
@@ -581,14 +581,14 @@
         "omslagpunt": 1352
       },
       {
+        "lageVasteKosten": "tibber",
+        "lageOpslag": "frank",
+        "omslagpunt": 1428
+      },
+      {
         "lageVasteKosten": "zonneplan",
         "lageOpslag": "budget",
         "omslagpunt": 1480
-      },
-      {
-        "lageVasteKosten": "frank",
-        "lageOpslag": "anwb",
-        "omslagpunt": 1556
       },
       {
         "lageVasteKosten": "vandebron",
@@ -641,6 +641,11 @@
         "omslagpunt": 2166
       },
       {
+        "lageVasteKosten": "liveenergy",
+        "lageOpslag": "frank",
+        "omslagpunt": 2355
+      },
+      {
         "lageVasteKosten": "nextenergy",
         "lageOpslag": "budget",
         "omslagpunt": 2400
@@ -674,6 +679,11 @@
         "lageVasteKosten": "tibber",
         "lageOpslag": "anwb",
         "omslagpunt": 3906
+      },
+      {
+        "lageVasteKosten": "powerpeers",
+        "lageOpslag": "frank",
+        "omslagpunt": 4018
       },
       {
         "lageVasteKosten": "om",
@@ -726,9 +736,9 @@
         "omslagpunt": 8820
       },
       {
-        "lageVasteKosten": "pure",
-        "lageOpslag": "frank",
-        "omslagpunt": 11515
+        "lageVasteKosten": "frank",
+        "lageOpslag": "anwb",
+        "omslagpunt": 10784
       },
       {
         "lageVasteKosten": "vattenfall",
@@ -759,6 +769,11 @@
         "lageVasteKosten": "essent",
         "lageOpslag": "anwb",
         "omslagpunt": 23500
+      },
+      {
+        "lageVasteKosten": "zonneplan",
+        "lageOpslag": "frank",
+        "omslagpunt": 64286
       },
       {
         "lageVasteKosten": "zonneplan",
