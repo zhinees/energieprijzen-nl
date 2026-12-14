@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T15:33:55.499Z",
+  "gegenereerdOp": "2026-12-14T20:58:29.437Z",
   "valuta": "EUR",
   "inclBtw": true,
   "omschrijving": "Gemiddeld vast of variabel stroomcontract voor huishoudens (CBS), per kWh en per jaar, incl. btw. Het leveringstarief is zonder energiebelasting; totaalPerKwh telt de energiebelasting van die maand erbij.",
@@ -10,22 +10,14 @@
     "licentie": "CC BY 4.0"
   },
   "laatste": {
-    "maand": "2026-10",
-    "leveringPerKwh": 0.1601,
+    "maand": "2026-11",
+    "leveringPerKwh": 0.17,
     "energiebelastingPerKwh": 0.1109,
-    "totaalPerKwh": 0.271,
-    "vastPerJaar": 115.74,
-    "vastPerMaand": 9.65
+    "totaalPerKwh": 0.2809,
+    "vastPerJaar": 116.34,
+    "vastPerMaand": 9.7
   },
   "maanden": [
-    {
-      "maand": "2025-11",
-      "leveringPerKwh": 0.1518,
-      "energiebelastingPerKwh": 0.1229,
-      "totaalPerKwh": 0.2747,
-      "vastPerJaar": 109.35,
-      "vastPerMaand": 9.11
-    },
     {
       "maand": "2025-12",
       "leveringPerKwh": 0.152,
@@ -113,6 +105,14 @@
       "totaalPerKwh": 0.271,
       "vastPerJaar": 115.74,
       "vastPerMaand": 9.65
+    },
+    {
+      "maand": "2026-11",
+      "leveringPerKwh": 0.17,
+      "energiebelastingPerKwh": 0.1109,
+      "totaalPerKwh": 0.2809,
+      "vastPerJaar": 116.34,
+      "vastPerMaand": 9.7
     }
   ]
 }
