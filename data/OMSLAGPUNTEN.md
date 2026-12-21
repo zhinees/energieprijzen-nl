@@ -31,10 +31,8 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Essent | EnergyZero | 42 |
 | Essent | Greenchoice | 42 |
 | Energiedirect | Frank Energie | 51 |
+| NextEnergy | Zonopnaam Energie | 106 |
 | Live Energy | Powerpeers | 169 |
-| NextEnergy | Pure Energie | 239 |
-| NextEnergy | Mega | 253 |
-| NextEnergy | Powerpeers | 284 |
 | Mega | Powerpeers | 294 |
 | Pure Energie | Powerpeers | 300 |
 | Energiek | Powerpeers | 390 |
@@ -42,47 +40,46 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Vattenfall (FlexPrijs) | Powerpeers | 625 |
 | Essent | Zonopnaam Energie | 1.150 |
 | Live Energy | Vandebron | 1.233 |
+| Essent | NextEnergy | 1.402 |
 | Essent | ANWB Energie | 1.665 |
 | Zonneplan | Vandebron | 1.788 |
 | Live Energy | Budget Thuis (Budget Energie) | 1.790 |
 | Live Energy | Tibber | 1.819 |
 | Live Energy | Frank Energie | 1.884 |
-| NextEnergy | Vandebron | 2.010 |
+| NextEnergy | ANWB Energie | 2.040 |
 | EnergyZero | Zonopnaam Energie | 2.440 |
 | Greenchoice | Zonopnaam Energie | 2.440 |
 | EnergyZero | ANWB Energie | 2.715 |
 | Greenchoice | ANWB Energie | 2.715 |
 | Live Energy | Energiedirect | 3.049 |
 | Zonopnaam Energie | ANWB Energie | 3.059 |
-| NextEnergy | Zonneplan | 3.120 |
 | Mega | Vandebron | 3.600 |
 | Eneco | ANWB Energie | 3.622 |
 | Pure Energie | Vandebron | 3.793 |
-| NextEnergy | Budget Thuis (Budget Energie) | 3.871 |
 | Energiek | Vandebron | 3.985 |
 | Eneco | Zonopnaam Energie | 3.990 |
-| NextEnergy | Tibber | 4.000 |
+| EnergyZero | NextEnergy | 4.141 |
+| Greenchoice | NextEnergy | 4.141 |
 | Zonneplan | Budget Thuis (Budget Energie) | 4.229 |
-| NextEnergy | Frank Energie | 4.253 |
 | Zonneplan | Tibber | 4.440 |
 | Live Energy | easyEnergy | 4.711 |
 | Live Energy | ANWB Energie | 4.742 |
 | easyEnergy | ANWB Energie | 4.762 |
 | Zonneplan | Frank Energie | 4.865 |
 | Live Energy | Zonopnaam Energie | 5.523 |
+| Eneco | NextEnergy | 6.030 |
 | easyEnergy | Zonopnaam Energie | 6.606 |
 | Energiedirect | ANWB Energie | 7.248 |
+| Live Energy | NextEnergy | 7.275 |
 | Live Energy | Eneco | 9.268 |
 | Live Energy | EnergyZero | 9.775 |
 | Live Energy | Greenchoice | 9.775 |
-| NextEnergy | ANWB Energie | 10.040 |
 | Eneco | EnergyZero | 10.909 |
 | Eneco | Greenchoice | 10.909 |
 | Zonneplan | ANWB Energie | 13.500 |
+| easyEnergy | NextEnergy | 15.231 |
 | Energiek | Pure Energie | 18.718 |
 | Energiedirect | Zonopnaam Energie | 22.636 |
-| NextEnergy | Zonopnaam Energie | 23.295 |
-| NextEnergy | Energiedirect | 24.000 |
 | Mega | Budget Thuis (Budget Energie) | 45.120 |
 | Essent | OM | nieuwe energie | 46.321 |
 | Mega | Tibber | 75.200 |
@@ -111,7 +108,6 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 
 | Lagere vaste kosten | Lagere opslag | Omslagpunt (m³/jaar) |
 | --- | --- | --- |
-| Vandebron | Frank Energie | 5 |
 | easyEnergy | EnergyZero | 109 |
 | easyEnergy | Greenchoice | 109 |
 | easyEnergy | Zonopnaam Energie | 120 |
@@ -120,33 +116,39 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Tibber | Live Energy | 197 |
 | Eneco | EnergyZero | 202 |
 | Eneco | Greenchoice | 202 |
+| easyEnergy | NextEnergy | 234 |
 | Eneco | Zonopnaam Energie | 242 |
+| Frank Energie | EnergyZero | 260 |
+| Frank Energie | Greenchoice | 260 |
+| Frank Energie | Zonopnaam Energie | 331 |
 | Vandebron | EnergyZero | 354 |
 | Vandebron | Greenchoice | 354 |
 | Tibber | Zonneplan | 374 |
 | easyEnergy | OM | nieuwe energie | 379 |
 | Energiedirect | Energiek | 399 |
 | Pure Energie | Budget Thuis (Budget Energie) | 451 |
+| Eneco | NextEnergy | 462 |
 | Vandebron | Zonopnaam Energie | 498 |
 | Tibber | Powerpeers | 499 |
 | Live Energy | Zonneplan | 511 |
-| Pure Energie | Frank Energie | 596 |
 | easyEnergy | ANWB Energie | 623 |
+| Frank Energie | NextEnergy | 625 |
 | Pure Energie | EnergyZero | 723 |
 | Pure Energie | Greenchoice | 723 |
 | Eneco | OM | nieuwe energie | 763 |
 | Tibber | Budget Thuis (Budget Energie) | 836 |
 | Pure Energie | Zonopnaam Energie | 910 |
+| Vandebron | NextEnergy | 914 |
 | Live Energy | Powerpeers | 923 |
+| Frank Energie | OM | nieuwe energie | 1.047 |
 | Live Energy | Budget Thuis (Budget Energie) | 1.054 |
 | Powerpeers | Budget Thuis (Budget Energie) | 1.096 |
+| Pure Energie | NextEnergy | 1.164 |
 | Eneco | ANWB Energie | 1.182 |
-| Frank Energie | EnergyZero | 1.222 |
-| Frank Energie | Greenchoice | 1.222 |
 | Tibber | EnergyZero | 1.352 |
 | Tibber | Greenchoice | 1.352 |
-| Tibber | Frank Energie | 1.428 |
 | Zonneplan | Budget Thuis (Budget Energie) | 1.480 |
+| Frank Energie | ANWB Energie | 1.556 |
 | Vandebron | OM | nieuwe energie | 1.568 |
 | Pure Energie | OM | nieuwe energie | 1.592 |
 | Pure Energie | Vandebron | 1.634 |
@@ -157,33 +159,32 @@ Omslagpunt per paar (onder het omslagpunt is de eerste goedkoper, erboven de twe
 | Powerpeers | Greenchoice | 2.098 |
 | Tibber | Zonopnaam Energie | 2.135 |
 | Vandebron | ANWB Energie | 2.166 |
-| Live Energy | Frank Energie | 2.355 |
-| NextEnergy | Budget Thuis (Budget Energie) | 2.400 |
 | Essent | Budget Thuis (Budget Energie) | 2.542 |
+| Tibber | NextEnergy | 2.567 |
 | Zonneplan | EnergyZero | 2.970 |
 | Zonneplan | Greenchoice | 2.970 |
 | Live Energy | Zonopnaam Energie | 3.597 |
 | Tibber | OM | nieuwe energie | 3.709 |
 | Tibber | ANWB Energie | 3.906 |
-| Powerpeers | Frank Energie | 4.018 |
+| Live Energy | NextEnergy | 4.084 |
 | OM | nieuwe energie | ANWB Energie | 4.422 |
-| NextEnergy | EnergyZero | 4.474 |
-| NextEnergy | Greenchoice | 4.474 |
 | Essent | EnergyZero | 4.806 |
 | Essent | Greenchoice | 4.806 |
 | Live Energy | ANWB Energie | 5.620 |
 | Live Energy | OM | nieuwe energie | 6.436 |
 | Powerpeers | Zonopnaam Energie | 6.701 |
+| Powerpeers | NextEnergy | 6.735 |
+| Zonopnaam Energie | NextEnergy | 6.826 |
 | Powerpeers | ANWB Energie | 7.925 |
 | Zonopnaam Energie | ANWB Energie | 8.820 |
-| Frank Energie | ANWB Energie | 10.784 |
+| NextEnergy | ANWB Energie | 9.600 |
+| Pure Energie | Frank Energie | 11.515 |
 | Vattenfall (FlexPrijs) | Budget Thuis (Budget Energie) | 12.048 |
 | Zonneplan | ANWB Energie | 13.125 |
 | Powerpeers | OM | nieuwe energie | 13.262 |
 | Energiedirect | Budget Thuis (Budget Energie) | 18.000 |
-| NextEnergy | ANWB Energie | 20.509 |
+| Zonneplan | NextEnergy | 20.880 |
 | Essent | ANWB Energie | 23.500 |
-| Zonneplan | Frank Energie | 64.286 |
 | Zonneplan | Zonopnaam Energie | 107.214 |
 | Vattenfall (FlexPrijs) | EnergyZero | 393.913 |
 | Vattenfall (FlexPrijs) | Greenchoice | 393.913 |
