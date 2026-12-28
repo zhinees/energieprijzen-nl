@@ -1,18 +1,14 @@
 # Bewaking
 
-Gemaakt door `npm run bewaken` op 2026-12-21. Bewaakt pagina's en pdf's van leveranciers zonder automatische bron (zie `bewaken` in `leveranciers/<id>.json`). 🔔 gewijzigd: controleer de tarieven en werk `handmatig` bij · ✓ ongewijzigd · 🆕 voor het eerst opgeslagen · ⚠️ ophalen mislukt.
+Gemaakt door `npm run bewaken` op 2026-12-28. Bewaakt pagina's en pdf's van leveranciers zonder automatische bron (zie `bewaken` in `leveranciers/<id>.json`). 🔔 gewijzigd: controleer de tarieven en werk `handmatig` bij · ✓ ongewijzigd · 🆕 voor het eerst opgeslagen · ⚠️ ophalen mislukt.
 
-## ⚠️ Mega: pagina Dynamisch energiecontract (zinnen over opslag, toeslag en vaste kosten)
+## ✓ Mega: pagina Dynamisch energiecontract (zinnen over opslag, toeslag en vaste kosten)
 
 <https://www.mega.nl/dynamisch-energiecontract/> · opgeslagen in `data/bewaakt/mega--dynamisch-energiecontract.txt`
 
-Fout: fetch failed
-
-## ⚠️ Mega: veelgestelde vragen dynamisch (zinnen over opslag, toeslag en vaste kosten)
+## ✓ Mega: veelgestelde vragen dynamisch (zinnen over opslag, toeslag en vaste kosten)
 
 <https://www.mega.nl/veelgestelde-vragen-dynamisch/> · opgeslagen in `data/bewaakt/mega--veelgestelde-vragen-dynamisch.txt`
-
-Fout: fetch failed
 
 ## ✓ Mega: productvoorwaarden Dynamisch (pdf)
 
