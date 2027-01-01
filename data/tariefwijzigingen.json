@@ -206,5 +206,21 @@
     "vanInclBtw": -0.02133,
     "naarInclBtw": 0,
     "bron": "rekentool"
+  },
+  {
+    "datum": "2027-01-01",
+    "leverancier": "zonopnaam",
+    "veld": "stroomVastPerMaand",
+    "vanInclBtw": 7.999583,
+    "naarInclBtw": 7.50075,
+    "bron": "rekentool"
+  },
+  {
+    "datum": "2027-01-01",
+    "leverancier": "zonopnaam",
+    "veld": "gasInkoopopslag",
+    "vanInclBtw": 0.07986,
+    "naarInclBtw": 0.09801,
+    "bron": "rekentool"
   }
 ]

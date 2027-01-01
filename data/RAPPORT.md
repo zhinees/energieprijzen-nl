@@ -4,7 +4,7 @@ Gemaakt door `npm run leveranciers`. ✅ uitgelezen van de site van de leveranci
 
 | Leverancier | stroomVastPerMaand | stroomInkoopopslag | gasVastPerMaand | gasInkoopopslag | terugleverCorrectie |
 | --- | --- | --- | --- | --- | --- |
-| ANWB Energie | 🧮 rekentool | ✅ website | 🧮 rekentool | ✅ website | ☑️ handmatig gecontroleerd |
+| ANWB Energie | 🧮 rekentool | ✅ website | 🧮 rekentool | ✅ website | ⚠️ uitlezen mislukt, handmatig |
 | Budget Thuis (Budget Energie) | 🧮 rekentool | 🧮 rekentool | 🧮 rekentool | 🧮 rekentool | 🧮 rekentool |
 | easyEnergy | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd |
 | Eneco | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd | ☑️ handmatig gecontroleerd |
@@ -28,4 +28,8 @@ Gemaakt door `npm run leveranciers`. ✅ uitgelezen van de site van de leveranci
 
 ## Energiebelasting
 
-☑️ handmatig gecontroleerd. Jaren: 2023, 2024, 2025, 2026, 2027.
+✅ uitgelezen van de site van de Belastingdienst. Jaren: 2023, 2024, 2025, 2026, 2027.
+
+## Ophaalfouten
+
+- **ANWB Energie**: rekentool: ANWB HTTP 500 voor /v0/get-quote/status

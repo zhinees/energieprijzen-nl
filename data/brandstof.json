@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-28T13:14:45.654Z",
+  "gegenereerdOp": "2027-01-01T12:45:44.346Z",
   "valuta": "EUR",
   "inclBtw": true,
   "omschrijving": "Gemiddelde pompprijs van benzine (Euro95) en diesel in Nederland (CBS), per liter, incl. btw en accijns: het gemiddelde van de laatste 30 dagen en per maand.",
@@ -10,11 +10,11 @@
     "licentie": "CC BY 4.0"
   },
   "laatste": {
-    "van": "2026-11-22",
-    "tot": "2026-12-21",
+    "van": "2026-11-29",
+    "tot": "2026-12-28",
     "dagen": 30,
-    "benzinePerLiter": 2.101,
-    "dieselPerLiter": 2.125
+    "benzinePerLiter": 2.1,
+    "dieselPerLiter": 2.091
   },
   "maanden": [
     {
@@ -85,9 +85,9 @@
     },
     {
       "maand": "2026-12",
-      "dagen": 21,
-      "benzinePerLiter": 2.103,
-      "dieselPerLiter": 2.095
+      "dagen": 28,
+      "benzinePerLiter": 2.1,
+      "dieselPerLiter": 2.083
     }
   ]
 }
